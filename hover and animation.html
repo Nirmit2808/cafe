@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Binary Beans Cafe | Hover &amp; Keyframes</title>
+    <style>
+        body {
+            background-color: #1c1412;
+            text-align: center;
+            margin-top: 80px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Simple keyframe animation alternating red and white */
+        @keyframes cafeColors {
+            0% {
+                color: #ff2e2e;
+            }
+            50% {
+                color: #ffffff;
+            }
+            100% {
+                color: #ff2e2e;
+            }
+        }
+
+        .home-link {
+            text-decoration: none;
+        }
+
+        .cafe-name {
+            font-size: 42px;
+            display: inline-block;
+            padding: 12px 24px;
+            border: 2px solid #ffffff;
+            animation: cafeColors 3s infinite;
+        }
+
+        /* Hover pseudo-class effect */
+        .cafe-name:hover {
+            background-color: #ff2e2e;
+            color: #ffffff;
+            border-color: #ff2e2e;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="Cafe.html" class="home-link">
+            <h1 class="cafe-name">Binary Beans Cafe</h1>
+        </a>
+    </nav>
+
+</body>
+</html>

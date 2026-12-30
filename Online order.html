@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Online Ordering </title>
+    </head>
+<body>
+    <h1> online ordering </h1>
+    <form>
+    <label for="cust-name">Full Name:</label><br>
+                    <input type="text"
+                     id="cust-name" 
+                     name="cust_name" 
+                     placeholder="Enter your name" required>
+                </p>
+
+                <p>
+                    <label for="cust-email">Email Address:</label><br>
+                    <input type="email" 
+                    id="cust-email"
+                     name="cust_email"
+                      placeholder="you@example.com" required>
+                </p>
+
+                <p>
+                    <label for="member-pass">Member PIN / Password (for rewards):</label><br>
+                    <input type="password" 
+                    id="member-pass"
+                     name="member_pass" 
+                     placeholder="Create or enter password">
+                </p>
+            
+            <br>
+
+            <!-- Drink Selection & Customization -->
+    
+                <p><strong>Select Coffee Size (Radio):</strong><br>
+                    <input type="radio" 
+                    id="size-small" 
+                    name="coffee_size" 
+                    value="small" checked>
+                    <label for="size-small">Small (8 oz)</label><br>
+
+                    <input type="radio"
+                     id="size-medium" 
+                     name="coffee_size" 
+                     value="medium">
+                    <label for="size-medium">Medium (12 oz)</label><br>
+
+                    <input type="radio"
+                     id="size-large"
+                      name="coffee_size" 
+                      value="large">
+                    <label for="size-large">Large (16 oz)</label>
+                </p>
+
+                <p><strong>Add-Ons &amp; Flavours (Checkbox):</strong><br>
+                    <input type="checkbox" 
+                    id="flavour-hazelnut" 
+                    name="addons"
+                     value="hazelnut">
+                    <label for="flavour-hazelnut">Roasted Hazelnut (+₹30)</label><br>
+
+                    <input type="checkbox"
+                     id="flavour-vanilla" 
+                     name="addons"
+                      value="vanilla">
+                    <label for="flavour-vanilla">French Vanilla (+₹30)</label><br>
+
+                    <input type="checkbox" 
+                    id="flavour-caramel"
+                     name="addons"
+                      value="caramel">
+                    <label for="flavour-caramel">Salted Caramel (+₹35)</label><br>
+
+                    <input type="checkbox" 
+                    id="extra-shot"
+                     name="addons" value="espresso_shot">
+                    <label for="extra-shot">Extra Espresso Shot (+₹50)</label>
+                </p>
+
+                <p>
+                    <label for="qty">Quantity (Number):</label><br>
+                    <input type="number" 
+                    id="qty"
+                     name="quantity" min="1" max="20" value="1" required>
+                </p>
+
+            <br>
+`
+                <p>
+                    <label for="cup-note-img">Upload Custom Cup Artwork / Reference (File):</label><br>
+                    <input type="file"
+                     id="cup-note-img"
+                      name="cup_artwork" accept="image/*">
+                </p>
+
+            <br>
+
+            <button type="submit">Place Order</button>
+        </form>
+</body>
+</html>                                          

@@ -1,0 +1,20 @@
+
+body {
+    background-color: #f5efe6;
+    color: #2c1e16;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+#navbar {
+    background-color: #3e2723;
+    padding: 14px 20px;
+    margin-bottom: 20px;
+}
+
+#navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 16px;
+    font-weight: bold;
+}

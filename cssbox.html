@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Binary Beans Cafe | Box Model</title>
+    <style>
+       
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5efe6;
+            color: #e12424;
+            margin: 24px;
+            padding: 12px;
+            border: 2px solid #d7ccc8;
+        }
+
+        #cafe-header {
+            background-color: #ea4629;
+            color: #ffffff;
+      
+            padding: 18px;
+            border: 3px solid #ffcc80;
+            margin-bottom: 20px;
+        }
+
+        .menu-box {
+            background-color: #ffffff;
+
+            padding: 16px;
+            border: 2px solid #f43235;
+            margin: 16px 0;
+        }
+
+        .menu-box h2 {
+            color: #4e342e;
+            margin-top: 0;
+            margin-bottom: 10px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #d7ccc8;
+        }
+
+        th, td {
+            padding: 8px 12px;
+            border: 1px solid #bcaaa4;
+        }
+
+        .price {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        #cafe-footer {
+            background-color: #e23434;
+            color: #ffe0b2;
+            padding: 12px 16px;
+            border: 2px solid #5d4037;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="cafe-header">
+        <h1>Binary Beans Cafe</h1>
+        <p>Fresh coffee for coders and students.</p>
+    </header>
+
+    <main>
+        <section class="menu-box">
+            <h2>Coffees</h2>
+            <table border="1">
+                <tr>
+                    <th>Drink</th>
+                    <th>Price</th>
+                </tr>
+                <tr>
+                    <td>Binary Espresso</td>
+                    <td class="price">₹140</td>
+                </tr>
+                <tr>
+                    <td>Syntax Caramel Latte</td>
+                    <td class="price">₹210</td>
+                </tr>
+                <tr>
+                    <td>Cold Brew 404</td>
+                    <td class="price">₹190</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="menu-box">
+            <h2>Flavours</h2>
+            <ul>
+                <li>Roasted Hazelnut <span class="price">(+₹30)</span></li>
+                <li>French Vanilla <span class="price">(+₹30)</span></li>
+                <li>Salted Caramel <span class="price">(+₹35)</span></li>
+                <li>Belgian Dark Mocha <span class="price">(+₹40)</span></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer id="cafe-footer">
+        <p>&copy; 2026 Binary Beans Cafe</p>
+    </footer>
+
+</body>
+</html>

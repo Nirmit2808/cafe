@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Binary Beans Cafe | Responsive Grid</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5efe6;
+            color: #d53535;
+            margin: 20px;
+            padding: 12px;
+            font-size: 16px;
+        }
+
+        /* Flexbox Navbar */
+        #navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #de4e34;
+            color: #ffffff;
+            padding: 14px 20px;
+            border: 3px solid #ffcc80;
+            margin-bottom: 20px;
+        }
+
+        .brand-title {
+            margin: 0;
+            color: #ffcc80;
+            font-size: 24px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 16px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 6px 10px;
+            border: 1px solid #ffcc80;
+        }
+
+        /* Two-Column CSS Grid Layout */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .menu-card {
+            background-color: #ffffff;
+            padding: 18px;
+            border: 2px solid #d92f32;
+        }
+
+        .menu-card h2 {
+            color: #4e342e;
+            margin-top: 0;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #d7ccc8;
+        }
+
+        .price {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        /* Media Query: Adjust layout and sizes on smaller screens (tablets & phones) */
+        @media (max-width: 768px) {
+            body {
+                margin: 10px;
+                padding: 8px;
+                font-size: 14px;
+            }
+
+            #navbar {
+                flex-direction: column;
+                gap: 12px;
+                padding: 12px;
+            }
+
+            .brand-title {
+                font-size: 20px;
+            }
+
+            /* Switch from 2 columns to 1 column */
+            .menu-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .menu-card {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="navbar">
+        <h1 class="brand-title">Binary Beans Cafe</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="Cafe.html">Home</a></li>
+                <li><a href="#menu.html">Coffees</a></li>
+                <li><a href="#desserts">Desserts</a></li>
+                <li><a href="online-order.html">Order</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Two-Column Grid Container -->
+    <main class="menu-grid">
+        <section id="coffees" class="menu-card">
+            <h2>Signature Coffees</h2>
+            <ul>
+                <li><strong>Binary Espresso</strong> <span class="price">(₹140)</span></li>
+                <li><strong>Syntax Caramel Latte</strong> <span class="price">(₹210)</span></li>
+                <li><strong>Cold Brew 404</strong> <span class="price">(₹190)</span></li>
+            </ul>
+        </section>
+
+        <section id="desserts" class="menu-card">
+            <h2>Fresh Desserts</h2>
+            <ul>
+                <li><strong>Tiramisu Slice</strong> <span class="price">(₹160)</span></li>
+                <li><strong>Dark Chocolate Brownie</strong> <span class="price">(₹120)</span></li>
+                <li><strong>Butter Croissant</strong> <span class="price">(₹110)</span></li>
+            </ul>
+        </section>
+    </main>
+
+</body>
+</html>
